@@ -1,4 +1,4 @@
-# Olá, eu sou o Lucas! 
+# Olá, eu sou o Lucas de Freitas! 
 
 Tenho 23 anos e sou estudante de Engenharia da computação na **ESAMC Santos**. Estou dando meus primeiros passos no mundo da tecnologia. acredito na prática constante e estou usando este espaço para registrar minha evolução.
 
